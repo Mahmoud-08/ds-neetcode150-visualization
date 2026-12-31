@@ -15,8 +15,9 @@ A web app with two parts that share one animation engine:
 
 ## Status
 
-- Milestone 1 (foundation) is in review on `milestone-1-foundation`. It is done once its pull request has passing tests, a preview link and Mahmoud's approval.
-- Next after that: milestone 2 (stack).
+- Milestone 1 (foundation) is finished. Pushes to `main` deploy to Cloudflare Workers, and pull requests get tests and a preview link.
+- Next: milestone 2 (stack). Plan it first and wait for Mahmoud's OK.
+- Don't run `npm audit fix --force`: it downgrades Astro and Wrangler by a major version. The known warnings are in build tools only.
 - Spec, look, stack, file structure and content pipeline are approved. The roadmap is a proposal: confirm it with Mahmoud before starting.
 - Update this section when a milestone is finished.
 
