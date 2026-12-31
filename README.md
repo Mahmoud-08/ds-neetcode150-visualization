@@ -2,7 +2,27 @@
 
 Drag-and-drop data structures that animate every step, and clear visual solutions to the NeetCode 150 problems.
 
-**Status:** planning is done and building hasn't started yet.
+**Status:** the foundation is in place. The first structure, a stack, comes next.
+
+## Run it
+
+You need Node 24.
+
+```
+npm install
+npm run dev
+```
+
+Then open http://localhost:4321.
+
+## Test it
+
+```
+npx playwright install chromium   # once
+npm run check
+npm test
+npm run test:browser
+```
 
 ## What it will do
 

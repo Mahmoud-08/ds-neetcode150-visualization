@@ -16,7 +16,7 @@ Build a static site with Astro, React and TypeScript, and write our own small an
 | Interface state | Zustand | Tiny, and it can be read outside React |
 | Code display | Shiki, run at build time | Coloured code with no highlighter sent to the browser |
 | Tests | Vitest and Playwright | Logic tests, plus real dragging in a real browser |
-| Hosting | Cloudflare | Static requests are [free and unlimited](https://flaviocopes.com/hosting-free-tiers/), within [20,000 files and 500 builds a month](https://developers.cloudflare.com/pages/platform/limits) |
+| Hosting | Cloudflare Workers | Static asset requests are [free and unlimited](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/), with up to [20,000 files](https://developers.cloudflare.com/workers/platform/limits/) and [3,000 build minutes a month](https://developers.cloudflare.com/workers/ci-cd/builds/limits-and-pricing/) |
 
 ## How it fits together
 
@@ -135,7 +135,7 @@ I animated every item and its pointer at once, in an automated browser with no g
 | 200 items | 25% | 0% |
 | 200 items, slow laptop | 36% | 74% |
 
-HTML and SVG meets the 50-item target with room to spare. At 200 moving items it doesn’t, so inputs will be capped and large grids will move only the cells that change. A real laptop’s graphics card should do better, and the first milestone will confirm that on Mahmoud’s machine.
+HTML and SVG meets the 50-item target with room to spare. At 200 moving items it doesn’t, so inputs will be capped and large grids will move only the cells that change. A real laptop’s graphics card should do better, and milestone 2 will confirm that on Mahmoud’s machine.
 
 ## Risks
 

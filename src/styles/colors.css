@@ -1,0 +1,14 @@
+/* Graphite. Components use only these names, so a light theme can be added here later. */
+:root {
+  color-scheme: dark;
+  --bg: #151617;
+  --bar: #1b1c1e;
+  --ink: #f1f1ee;
+  --ink-2: #a9abad;
+  --line: #ffffff1a;
+  --item: #2c2e31;
+  --item-lifted: #383b3f;
+  --accent: #83cbff;
+  --accent-ink: #0c1a24;
+  --done: #3d4a52;
+}
