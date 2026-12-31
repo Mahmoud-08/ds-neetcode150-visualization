@@ -135,7 +135,7 @@ I animated every item and its pointer at once, in an automated browser with no g
 | 200 items | 25% | 0% |
 | 200 items, slow laptop | 36% | 74% |
 
-HTML and SVG meets the 50-item target with room to spare. At 200 moving items it doesn’t, so inputs will be capped and large grids will move only the cells that change. A real laptop’s graphics card should do better, and the first milestone will confirm that on Mahmoud’s machine.
+HTML and SVG meets the 50-item target with room to spare. At 200 moving items it doesn’t, so inputs will be capped and large grids will move only the cells that change. A real laptop’s graphics card should do better, and milestone 2 will confirm that on Mahmoud’s machine.
 
 ## Risks
 

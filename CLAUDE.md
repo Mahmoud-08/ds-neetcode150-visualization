@@ -15,7 +15,8 @@ A web app with two parts that share one animation engine:
 
 ## Status
 
-- Nothing is built yet. Start with milestone 1 in `docs/roadmap.md`.
+- Milestone 1 (foundation) is in review on `milestone-1-foundation`. It is done once its pull request has passing tests, a preview link and Mahmoud's approval.
+- Next after that: milestone 2 (stack).
 - Spec, look, stack, file structure and content pipeline are approved. The roadmap is a proposal: confirm it with Mahmoud before starting.
 - Update this section when a milestone is finished.
 
@@ -27,6 +28,21 @@ A web app with two parts that share one animation engine:
 - **Look:** dark Graphite, with colours from `docs/prototypes/drag-feel/style.css`.
 - **Starting motion values:** settle 420 ms, bounce 0, lift 5%. No tilt or wobble. Mahmoud will keep tuning these, so keep them in one small file.
 - **Traces:** a TypeScript version of each approach generates the steps. Solutions link to steps by name with `@step` markers, never by line number.
+
+- **Packages:** npm. TypeScript stays on 6 until `@astrojs/check` supports 7.
+- **Theme for now:** dark only. Components use the names in `src/styles/colors.css`, so light can be added there.
+- **Motion values:** `src/engine/motion.ts`.
+
+## Open questions
+
+Raise each one when planning its milestone.
+
+- Milestone 2: how 50 items fit on a stack (pan and zoom, or smaller items), and whether the infinite canvas and structure tray belong here.
+- Milestone 2: what gesture means "peek" by dragging.
+- Milestone 2: the docs describe springs and a timeline, but the prototype also has a curved "flight" for button moves. Proposal: keep it and document it.
+- Milestone 3: the local `g++` is 6.3 (MinGW) and should be upgraded.
+- Milestone 4: no milestone builds pointer and window overlays, which the MVP problems need. Proposal: add them here.
+- Before launch: light theme (no milestone builds it) and licence (the repository is already public).
 
 ## Not confirmed
 
@@ -58,4 +74,5 @@ These are assumptions. Ask before relying on one in a way that's hard to undo.
 - Be casual, direct and concise. Recommend one option instead of listing many.
 - Say plainly when something is too big, risky or a bad idea, and estimate the real effort.
 - Work in small pull requests: one structure or one problem at a time.
+- One milestone per chat: plan it, build it, and start a new chat only when it is 100% done.
 - Stop for approval after each milestone. After milestone 3, decide together whether the slice feels great before scaling.
