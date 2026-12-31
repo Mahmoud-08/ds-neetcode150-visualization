@@ -16,7 +16,7 @@ Build a static site with Astro, React and TypeScript, and write our own small an
 | Interface state | Zustand | Tiny, and it can be read outside React |
 | Code display | Shiki, run at build time | Coloured code with no highlighter sent to the browser |
 | Tests | Vitest and Playwright | Logic tests, plus real dragging in a real browser |
-| Hosting | Cloudflare | Static requests are [free and unlimited](https://flaviocopes.com/hosting-free-tiers/), within [20,000 files and 500 builds a month](https://developers.cloudflare.com/pages/platform/limits) |
+| Hosting | Cloudflare Workers | Static asset requests are [free and unlimited](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/), with up to [20,000 files](https://developers.cloudflare.com/workers/platform/limits/) and [3,000 build minutes a month](https://developers.cloudflare.com/workers/ci-cd/builds/limits-and-pricing/) |
 
 ## How it fits together
 

@@ -1,0 +1,9 @@
+{
+  // Must match the Worker's name in the Cloudflare dashboard. It is also part of the web address.
+  "name": "ds-visualizer",
+  "compatibility_date": "2026-12-30",
+  // A static site: Cloudflare serves the built files and runs no server code.
+  "assets": { "directory": "./dist" },
+  // Lets each branch get its own preview. Nothing differs from production.
+  "previews": {}
+}
